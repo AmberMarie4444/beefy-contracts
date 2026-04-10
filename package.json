@@ -91,7 +91,7 @@
     "@uniswap/v2-core": "^1.0.1",
     "@uniswap/v3-periphery": "^1.4.1",
     "abi-to-sol": "^0.5.2",
-    "axios": "^0.21.2",
+    "axios": "^1.15.0",
     "chai": "^4.2.0",
     "dotenv": "^10.0.0",
     "ds-test": "https://github.com/dapphub/ds-test.git#9310e879db8ba3ea6d5c6489a579118fd264a3f5",
